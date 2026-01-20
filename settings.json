@@ -1,0 +1,9 @@
+{
+  "RadiusPx": 40,
+  "Sensitivity": 30.0,
+  "Deadzone": 0.050,
+  "UseCubicCurve": true,
+  "UpdateHz": 500,
+  "HotkeyToggle": "D0",
+  "HotkeyEmergency": "F12"
+}
